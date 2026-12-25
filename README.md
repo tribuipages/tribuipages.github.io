@@ -1,1 +1,1 @@
-# buitrimail-byte.github.io
+# tribuipages.github.io
